@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35506.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecurityLib", "SecurityLib\SecurityLib.csproj", "{810988D5-F1AF-4F6D-AD44-A2B0C0E92393}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecurityLib.Tests", "SecurityLib.Tests\SecurityLib.Tests.csproj", "{35800C5D-C41A-4DF8-93BD-87C3474776B4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Задача 1", "Задача 1", "{F5FABB46-C05E-4F9F-A9C5-03F959CF612C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Задача 2", "Задача 2", "{4A9222CB-0104-4287-813E-2A68653BCA55}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Задача 3", "Задача 3", "{DCF08C1F-AC27-47F8-9452-77721537DA49}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactApp", "ContactApp\ContactApp.csproj", "{98D9C174-4C8D-42D6-8FB8-52EF5748E6B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactApp.Core", "ContactApp.Core\ContactApp.Core.csproj", "{9251DEA6-3D05-45E2-BF3F-F831D884AFFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactApp.Testsss", "ContactApp.Testsss\ContactApp.Testsss.csproj", "{D8C0E723-EF24-421B-942B-99FAB2146410}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{810988D5-F1AF-4F6D-AD44-A2B0C0E92393}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{810988D5-F1AF-4F6D-AD44-A2B0C0E92393}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{810988D5-F1AF-4F6D-AD44-A2B0C0E92393}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{810988D5-F1AF-4F6D-AD44-A2B0C0E92393}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35800C5D-C41A-4DF8-93BD-87C3474776B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35800C5D-C41A-4DF8-93BD-87C3474776B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35800C5D-C41A-4DF8-93BD-87C3474776B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35800C5D-C41A-4DF8-93BD-87C3474776B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98D9C174-4C8D-42D6-8FB8-52EF5748E6B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98D9C174-4C8D-42D6-8FB8-52EF5748E6B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98D9C174-4C8D-42D6-8FB8-52EF5748E6B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98D9C174-4C8D-42D6-8FB8-52EF5748E6B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9251DEA6-3D05-45E2-BF3F-F831D884AFFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9251DEA6-3D05-45E2-BF3F-F831D884AFFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9251DEA6-3D05-45E2-BF3F-F831D884AFFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9251DEA6-3D05-45E2-BF3F-F831D884AFFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8C0E723-EF24-421B-942B-99FAB2146410}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8C0E723-EF24-421B-942B-99FAB2146410}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8C0E723-EF24-421B-942B-99FAB2146410}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8C0E723-EF24-421B-942B-99FAB2146410}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{810988D5-F1AF-4F6D-AD44-A2B0C0E92393} = {F5FABB46-C05E-4F9F-A9C5-03F959CF612C}
+		{35800C5D-C41A-4DF8-93BD-87C3474776B4} = {F5FABB46-C05E-4F9F-A9C5-03F959CF612C}
+		{98D9C174-4C8D-42D6-8FB8-52EF5748E6B3} = {4A9222CB-0104-4287-813E-2A68653BCA55}
+		{9251DEA6-3D05-45E2-BF3F-F831D884AFFC} = {DCF08C1F-AC27-47F8-9452-77721537DA49}
+		{D8C0E723-EF24-421B-942B-99FAB2146410} = {DCF08C1F-AC27-47F8-9452-77721537DA49}
+	EndGlobalSection
+EndGlobal
