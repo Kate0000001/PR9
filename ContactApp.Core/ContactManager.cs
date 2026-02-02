@@ -1,12 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.InteropServices;
 
 namespace ContactApp
 {
 
     public class ContactManager
     {
+        
         public List<Contact> Contacts { get; private set; }
 
         public ContactManager()
@@ -72,5 +74,8 @@ namespace ContactApp
         {
             Contacts.Clear();
         }
+
+
+        
     }
 }
